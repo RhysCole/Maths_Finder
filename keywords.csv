@@ -1,0 +1,931 @@
+Keyword,Topic_ID,Score
+re z,501,10
+im z,501,10
+z star,501,10
+a ib,501,9
+x iy,501,9
+complex z,501,7
+complex w,501,7
+arg z,502,10
+mod z,502,10
+locus,502,9
+shade,502,8
+region,502,8
+circle,502,7
+radius,502,7
+centre,502,7
+half line,502,10
+bisector,502,10
+pi 2,502,5
+pi 3,502,5
+pi 4,502,5
+arg z a,502,10
+z w,502,9
+method diff,503,10
+sum r,503,8
+sum r2,503,10
+sum r3,503,10
+sum n,503,7
+sigma,503,8
+telescope,503,9
+cancel,503,7
+partial,503,9
+fracs,503,8
+alpha beta,504,10
+gamma,504,10
+delta,504,10
+roots poly,504,10
+poly eq,504,9
+cubic,504,7
+quartic,504,7
+coeff,504,6
+new eq,504,10
+w x,504,8
+subst,504,7
+vol rev,505,10
+vol sol,505,10
+rotate x,505,10
+rotate y,505,10
+about x,505,10
+about y,505,10
+360,505,9
+2pi,505,9
+curve c,505,6
+finite,505,6
+bounded,505,7
+det a,506,10
+det m,506,10
+inv a,506,10
+inv m,506,10
+a 1,506,10
+m 1,506,10
+matrix,506,8
+singular,506,10
+non sing,506,10
+consistent,506,10
+planes,506,9
+intersect,506,8
+sheaf,506,10
+prism,506,10
+lin trans,507,10
+trans t,507,10
+mat m,507,8
+mat t,507,8
+inv point,507,10
+inv line,507,10
+image p,507,10
+reflect,507,9
+rotate,507,9
+stretch,507,9
+enlarge,507,9
+scale fac,507,9
+area fac,507,10
+vol fac,507,10
+induction,508,10
+prove n,508,10
+true n 1,508,10
+true n k,508,10
+step k 1,508,10
+assume,508,8
+divisible,508,10
+multiple,508,9
+integer n,508,6
+vec eq,509,10
+line l,509,10
+plane p,509,10
+plane pi,509,10
+r a tb,509,10
+r n p,509,10
+dist,509,7
+perp,509,9
+short dist,509,10
+acute,509,8
+angle,509,7
+cross prod,509,10
+dot prod,509,10
+scalar,509,9
+triple,509,10
+tetra,509,10
+parallele,509,10
+skew,509,10
+norm,509,8
+de moivre,601,10
+euler,601,10
+exp i,601,10
+cos nt,601,10
+sin nt,601,10
+tan nt,601,10
+cos n,601,9
+sin n,601,9
+z 1 z,601,10
+nth root,601,10
+unity,601,10
+polygon,601,8
+maclaurin,602,10
+taylor,602,10
+expand,602,9
+series,602,9
+powers x,602,9
+f 0,602,10
+f 0,602,10
+f 0,602,10
+ln 1 x,602,10
+e x,602,9
+sin x,602,9
+cos x,602,9
+approx,602,8
+valid,602,8
+improper,603,10
+int inf,603,10
+int 1 a2,603,10
+int sqrt,603,10
+arcsin,603,10
+arccos,603,10
+arctan,603,10
+mean val,603,10
+int f x,603,9
+converge,603,8
+diverge,603,8
+param vol,604,10
+x f t,604,10
+y g t,604,10
+dx dt,604,10
+dy dt,604,10
+param,604,9
+vol t,604,10
+bowl,604,8
+liquid,604,8
+container,604,8
+polar,605,10
+r f t,605,10
+theta,605,10
+initial,605,10
+pole,605,9
+cardioid,605,10
+limacon,605,10
+area sect,605,10
+int r2,605,10
+tangent,605,9
+sinh,606,10
+cosh,606,10
+tanh,606,10
+arsinh,606,10
+arcosh,606,10
+artanh,606,10
+osborn,606,10
+log form,606,10
+hyp id,606,10
+hyp eq,606,10
+int fac,607,10
+i f,607,10
+aux eq,607,10
+comp func,607,10
+part int,607,10
+gen sol,607,10
+part sol,607,10
+diff eq,607,9
+2nd order,607,10
+1st order,607,10
+y ae,607,10
+shm,608,10
+damp,608,10
+light,608,9
+heavy,608,9
+crit,608,9
+oscil,608,9
+spring,608,8
+mass,608,8
+predator,608,10
+prey,608,10
+coupled,608,10
+dx dt,608,10
+dy dt,608,10
+popul,608,9
+model,608,8
+refine,608,8z1
+z2,501,10
+z1/z2,501,10
+re(z),501,9
+im(z),501,9
+solve z,501,7
+complex eq,501,8
+complex sol,501,8
+find z,501,6
+given z,501,5
+val a b,501,7
+real a b,501,7
+complex w,501,5
+z is root,501,9
+root of f,501,8
+f(z) = 0,501,10
+quad z,501,7
+coeff real,501,8
+non real,501,7
+conjugate z,501,9
+mod z,502,8
+arg z,502,8
+|z-a|,502,10
+|z-w|,502,10
+arg(z-a),502,10
+pi/2,502,5
+pi/3,502,5
+pi/4,502,5
+pi/6,502,5
+3pi/4,502,5
+-pi,502,5
+locus c,502,9
+locus p,502,9
+sketch c,502,7
+shade r,502,8
+region s,502,8
+bisector,502,10
+circle,502,7
+radius,502,6
+centre,502,6
+half line,502,10
+max |z|,502,9
+min |z|,502,9
+greatest arg,502,9
+least arg,502,9
+sum r,503,7
+sum r2,503,10
+sum r3,503,10
+sigma r,503,8
+sigma n,503,8
+r=1,503,6
+to n,503,5
+to 2n,503,7
+to infinity,503,9
+find sum,503,6
+show sum,503,7
+hence sum,503,9
+partial frac,503,10
+method diff,503,10
+diff terms,503,8
+cancel out,503,7
+telescope,503,6
+limit n,503,7
+converge,503,8
+alpha beta,504,10
+alpha gamma,504,10
+beta gamma,504,10
+sum roots,504,9
+prod roots,504,9
+new eq,504,10
+root eq,504,8
+f(x)=0,504,7
+cubic eq,504,8
+quartic eq,504,8
+poly roots,504,9
+transform,504,9
+subst w,504,10
+w=x,504,7
+w=1/x,504,9
+w=x-1,504,8
+w=x+2,504,8
+coeffs,504,6
+vol rev,505,10
+vol sol,505,9
+rotate x,505,10
+rotate y,505,10
+360 deg,505,10
+2pi rad,505,10
+about x,505,9
+about y,505,9
+curve c,505,6
+y=f(x),505,5
+x=a,505,4
+x=b,505,4
+pi int,505,10
+int y2,505,10
+int x2,505,10
+exact vol,505,9
+region r,505,6
+bounded,505,7
+det m,506,10
+det a,506,10
+inv m,506,10
+inv a,506,10
+m-1,506,10
+a-1,506,10
+singular,506,10
+non sing,506,9
+mat m,506,7
+mat a,506,7
+mat b,506,7
+2x2,506,8
+3x3,506,8
+identity i,506,9
+zero mat,506,8
+system eq,506,9
+planes,506,9
+intersect,506,8
+consistent,506,9
+no sol,506,10
+inf sol,506,10
+unique sol,506,9
+sheaf,506,10
+prism,506,10
+lin trans,507,10
+trans t,507,9
+mat t,507,9
+inv point,507,10
+inv line,507,10
+line inv,507,10
+map p,507,8
+map q,507,8
+onto,507,7
+image p,507,9
+image q,507,9
+reflect,507,9
+rotate,507,9
+stretch,507,9
+enlarge,507,9
+scale fac,507,8
+area fac,507,10
+vol fac,507,10
+det trans,507,9
+composite,507,9
+trans ab,507,9
+induction,508,10
+prove n,508,10
+true n=1,508,10
+true n=k,508,10
+step n=k+1,508,10
+divisible,508,10
+mult of,508,9
+integer n,508,6
+pos int,508,7
+all n,508,8
+mat n,508,9
+sum n,508,9
+assume k,508,8
+hence true,508,7
+vec eq,509,10
+line l,509,9
+plane p,509,9
+plane pi,509,10
+r=a+tb,509,10
+r.n=p,509,10
+dist point,509,9
+dist line,509,9
+dist plane,509,9
+perp dist,509,10
+short dist,509,10
+angle line,509,10
+angle plane,509,10
+acute ang,509,9
+cross prod,509,10
+dot prod,509,9
+scalar prod,509,9
+vec prod,509,10
+triple prod,509,10
+tetrahedron,509,10
+parallelepiped,509,10
+vol tetra,509,10
+skew lines,509,10
+norm vec,509,8
+dir vec,509,8
+de moivre,601,10
+cos nt,601,10
+sin nt,601,10
+tan nt,601,10
+cos^n,601,9
+sin^n,601,9
+nth root,601,10
+root unity,601,10
+exp i,601,9
+euler,601,10
+z+1/z,601,10
+z-1/z,601,10
+series i,601,9
+c+is,601,10
+polygon,601,7
+vertices,601,7
+maclaurin,602,10
+taylor,602,10
+series f,602,9
+expand f,602,9
+powers x,602,8
+deriv x=0,602,9
+f'(0),602,10
+f''(0),602,10
+f'''(0),602,10
+diff eq ser,602,9
+ln(1+x),602,8
+e^x ser,602,8
+sin x ser,602,8
+cos x ser,602,8
+arctan ser,602,8
+approx,602,6
+valid,602,6
+improper,603,10
+int inf,603,10
+int 1/a2,603,9
+int sqrt,603,9
+arcsin,603,10
+arccos,603,10
+arctan,603,10
+mean val,603,10
+int f(x),603,5
+limits,603,5
+boundary,603,6
+converge int,603,9
+div int,603,9
+param vol,604,10
+x=f(t),604,9
+y=g(t),604,9
+dx/dt,604,10
+dy/dt,604,10
+param eq,604,8
+vol t,604,10
+rotate t,604,9
+model vol,604,8
+capacity,604,8
+bowl,604,7
+liquid,604,6
+polar c,605,10
+r=f(t),605,10
+theta=,605,9
+initial line,605,10
+pole o,605,9
+cardioid,605,10
+limacon,605,10
+area sect,605,10
+int r2,605,10
+tangent p,605,9
+perp init,605,9
+para init,605,9
+max r,605,8
+loop,605,7
+enclosed,605,8
+sinh,606,10
+cosh,606,10
+tanh,606,10
+sech,606,10
+coth,606,10
+arsinh,606,10
+arcosh,606,10
+artanh,606,10
+hyp id,606,10
+hyp eq,606,9
+hyp int,606,9
+hyp diff,606,9
+osborn,606,10
+log form,606,9
+solve hyp,606,8
+int fac,607,10
+i.f.,607,10
+dy/dx+,607,10
+aux eq,607,10
+comp func,607,10
+part int,607,10
+gen sol,607,10
+part sol,607,10
+diff eq,607,8
+2nd order,607,10
+1st order,607,10
+y=ae,607,9
+bound cond,607,8
+init cond,607,8
+const coeff,607,7
+model diff,608,10
+shm,608,10
+damp,608,10
+light damp,608,10
+heavy damp,608,10
+crit damp,608,10
+oscil,608,9
+spring,608,8
+mass,608,7
+predator,608,10
+prey,608,10
+coupled,608,10
+dx/dt=,608,9
+dy/dt=,608,9
+popul,608,8
+limit model,608,7
+refine,608,7
+imaginary part,501,10
+real part,501,10
+complex conjugate,501,10
+purely imaginary,501,9
+purely real,501,9
+complex root,501,9
+sum of roots,501,8
+product of roots,501,8
+equate real and imaginary parts,501,8
+complex plane,501,8
+fundamental theorem of algebra,501,8
+imaginary unit,501,8
+z*,501,7
+complex coefficient,501,7
+non-real root,501,7
+a+ib,501,7
+quadratic equation,501,6
+cubic equation,501,6
+quartic equation,501,6
+discriminant,501,6
+non-real complex,501,6
+simplify complex,501,5
+solve for z,501,4
+imaginary,501,4
+real constants,501,3
+argand diagram,502,10
+modulus-argument form,502,10
+principal argument,502,10
+half-line,502,9
+circle locus,502,9
+perpendicular bisector locus,502,9
+maximum value of |z|,502,8
+minimum value of |z|,502,8
+region on argand diagram,502,8
+distance between complex numbers,502,8
+modulus,502,7
+argument,502,7
+|z|,502,7
+arg(z),502,7
+locus,502,7
+loci,502,7
+geometric representation,502,6
+rotation in argand diagram,502,6
+translation of complex,502,6
+scale factor complex,502,5
+radians,502,4
+sketch the locus,502,8
+shade the region,502,7
+cartesian equation of the locus,502,8
+method of differences,503,10
+standard summation formulae,503,10
+partial fractions,503,9
+sum to n terms,503,9
+express as partial fractions,503,8
+hence find the sum,503,8
+sum to infinity,503,8
+sum of squares,503,7
+sum of cubes,503,7
+limit as n,503,7
+cancellation in sum,503,7
+finite series,503,6
+evaluate the sum,503,6
+sequence,503,5
+rth term,503,5
+algebraic fraction,503,4
+difference of two terms,503,4
+integer n,503,4
+positive integer n,503,4
+infinite series,503,4
+sigma notation,503,6
+summation,503,6
+show that the sum,503,5
+prove the sum,503,5
+converges,503,4
+roots of polynomials,504,10
+alpha+beta+gamma,504,10
+new equation with roots,504,10
+transform equation,504,9
+elementary symmetric polynomials,504,9
+pair of complex roots,504,9
+relation between roots and coefficients,504,8
+product of roots,504,8
+complex roots in conjugate pairs,504,8
+polynomial equation,504,7
+cubic equation roots,504,7
+quartic equation roots,504,7
+real coefficients,504,7
+degree 3 polynomial,504,6
+degree 4 polynomial,504,6
+alpha beta gamma,504,10
+alpha^2 + beta^2,504,9
+substitution w =,504,8
+coefficients of f(x),504,6
+roots alpha beta,504,8
+deduce the value,504,5
+exact value of the root,504,5
+show that alpha,504,4
+cubic,504,3
+volume of revolution,505,10
+rotate 360 about x-axis,505,10
+rotate 360 about y-axis,505,10
+rotated completely,505,9
+completely about the x-axis,505,9
+completely about the y-axis,505,9
+solid generated,505,8
+exact volume,505,8
+volume of the solid,505,8
+rotation of curve,505,8
+volume generated,505,8
+bounded by the curve,505,7
+limits of integration,505,6
+cross-sectional area,505,6
+integration to find volume,505,6
+finite region,505,5
+rotate 2pi radians,505,9
+x-axis,505,3
+y-axis,505,3
+pi integral y^2,505,10
+pi integral x^2,505,10
+curve c,505,3
+region r,505,4
+rotated through 2pi,505,8
+volume v,505,5
+singular matrix,506,10
+non-singular matrix,506,10
+identity matrix,506,9
+zero matrix,506,9
+associative matrix,506,8
+non-commutative,506,8
+consistent system,506,8
+inconsistent system,506,8
+sheaf of planes,506,9
+prism of planes,506,9
+unique solution,506,7
+infinite solutions,506,7
+no solutions,506,7
+intersecting planes,506,7
+parallel planes,506,7
+determinant,506,6
+inverse matrix,506,6
+transpose,506,6
+matrix multiplication,506,5
+addition of matrices,506,4
+system of linear equations,506,6
+2x2 matrix,506,5
+3x3 matrix,506,5
+matrix m,506,5
+det(m),506,7
+linear transformation,507,10
+invariant point,507,10
+invariant line,507,10
+line of invariant points,507,10
+area scale factor,507,9
+volume scale factor,507,9
+successive transformations,507,9
+composite transformation,507,9
+standard matrix,507,8
+image of a point,507,8
+map onto,507,7
+mapped onto,507,7
+reflection matrix,507,7
+rotation matrix,507,7
+enlargement matrix,507,7
+stretch matrix,507,7
+matrix ba,507,6
+geometric interpretation,507,6
+determinant as scale factor,507,6
+origin invariant,507,5
+transform the unit square,507,8
+anticlockwise rotation,507,7
+transformation t,507,6
+matrix represents,507,5
+coordinates of the image,507,5
+prove by induction,508,10
+mathematical induction,508,10
+inductive step,508,9
+assume true for n=k,508,9
+induction hypothesis,508,9
+summation induction,508,8
+matrix induction,508,8
+divisibility induction,508,8
+recurrence relation induction,508,8
+inequality induction,508,8
+sequence induction,508,8
+base case,508,7
+n=k+1,508,7
+divisible by,508,6
+multiple of,508,6
+prove that for all positive integers,508,6
+n is an integer,508,4
+strictly greater than,508,5
+prove the formula,508,5
+initial value,508,4
+n >= 1,508,4
+for all n in z+,508,7
+kth term,508,5
+u_n+1,508,6
+n=1,508,3
+vector equation of a line,509,10
+vector equation of a plane,509,10
+scalar triple product,509,10
+volume of tetrahedron,509,10
+angle between line and plane,509,9
+angle between two planes,509,9
+shortest distance from point to line,509,9
+shortest distance from point to plane,509,9
+cartesian equation of a plane,509,9
+skew lines,509,8
+intersecting lines,509,8
+cross product,509,7
+vector product,509,7
+angle between two lines,509,7
+normal vector,509,7
+scalar product,509,6
+dot product,509,6
+perpendicular vectors,509,6
+parallel vectors,509,6
+direction vector,509,5
+position vector,509,5
+r . n = p,509,8
+r = a + lambda b,509,8
+distance between skew lines,509,9
+plane pi,509,6
+de moivre's theorem,601,10
+roots of unity,601,10
+euler's relation,601,9
+multiple angle formulae,601,8
+express in terms of multiple angles,601,8
+nth roots of a complex number,601,8
+regular polygon argand diagram,601,8
+geometric sum of roots,601,8
+sum of series involving complex numbers,601,8
+c+is method,601,10
+cos theta + isin theta,601,9
+e^(i theta),601,9
+cos n theta,601,7
+sin n theta,601,7
+tan n theta,601,7
+cos^n theta,601,7
+sin^n theta,601,7
+z + z^-1,601,8
+z - z^-1,601,8
+z^n = w,601,7
+vertices of polygon,601,6
+complex exponential,601,6
+prove using de moivre,601,7
+cube roots of unity,601,8
+roots lie on a circle,601,7
+maclaurin series,602,10
+taylor series,602,10
+ascending powers of x,602,9
+standard series expansions,602,8
+composite series,602,8
+interval of convergence,602,8
+radius of convergence,602,8
+evaluate derivatives at x=0,602,7
+expansion of e^x,602,7
+expansion of ln(1+x),602,7
+expansion of sin x,602,7
+expansion of cos x,602,7
+differential equation to find series coefficients,602,8
+higher derivatives,602,6
+f''(x),602,6
+f'''(x),602,6
+valid for,602,6
+substitute into series,602,5
+approximation using series,602,5
+limit using series,602,5
+remainder term,602,5
+first four non-zero terms,602,8
+series expansion,602,6
+power series,602,6
+small values of x,602,5
+improper integrals,603,10
+infinite limit of integration,603,9
+integrate 1/(a^2+x^2),603,9
+integrate 1/sqrt(a^2-x^2),603,9
+trigonometric substitution,603,8
+evaluate the improper integral,603,8
+convergence of integral,603,8
+mean value of a function,603,8
+undefined at a limit,603,7
+inverse trigonometric functions,603,7
+arcsin x,603,7
+arccos x,603,7
+arctan x,603,7
+partial fractions for integration,603,6
+integrate rational functions,603,6
+substitution method for hard integrals,603,6
+exact value of integral,603,6
+limiting value of integral,603,6
+infinite area,603,6
+limit as x tends to infinity,603,5
+integrate f(x),603,4
+by parts,603,4
+definite integral,603,4
+show that the integral,603,4
+calculate the exact area,603,4
+parametric volume,604,10
+volume parametrically,604,10
+volume around y-axis parametrically,604,9
+exact volume of revolution,604,8
+model solid,604,8
+container volume,604,8
+water capacity,604,8
+maximum volume,604,7
+solid of revolution,604,7
+x = f(t),604,6
+y = g(t),604,6
+pi integral y^2 dx/dt,604,10
+rotated through 2 pi,604,6
+parametric equations,604,6
+volume v,604,5
+rotation about x-axis,604,5
+rotation about y-axis,604,5
+find the volume,604,4
+modelling a physical object,604,7
+curve defined parametrically,604,6
+limits for t,604,6
+generate a solid,604,5
+capacity of the bowl,604,8
+interior volume,604,7
+cross-section,604,4
+polar coordinates,605,10
+initial line,605,10
+pole,605,10
+cardioid,605,10
+limacon,605,10
+area of a sector,605,9
+tangents to polar curves,605,9
+parallel to initial line,605,9
+perpendicular to initial line,605,9
+polar integration limits,605,8
+area enclosed by polar curve,605,8
+r theta,605,7
+r = f(theta),605,7
+convert to cartesian coordinates,605,7
+convert to polar coordinates,605,7
+x = r cos theta,605,6
+y = r sin theta,605,6
+sketch polar curve,605,6
+1/2 integral r^2 d theta,605,10
+dr/d theta = 0,605,7
+dx/d theta = 0,605,7
+dy/d theta = 0,605,7
+half-line theta = alpha,605,7
+polar curve c,605,6
+find the exact area,605,4
+sinh x,606,10
+cosh x,606,10
+tanh x,606,10
+arsinh x,606,10
+arcosh x,606,10
+artanh x,606,10
+hyperbolic identities,606,9
+osborn's rule,606,9
+hyperbolic substitution for integration,606,9
+logarithmic forms of inverse hyperbolic functions,606,8
+differentiate hyperbolic functions,606,7
+integrate hyperbolic functions,606,7
+solve hyperbolic equations,606,7
+sketch hyperbolic curves,606,7
+substitute x = a sinh u,606,8
+definitions in terms of exponentials,606,6
+e^x and e^-x,606,6
+cosh^2 x - sinh^2 x = 1,606,9
+exact value of hyperbolic,606,6
+inverse hyperbolic,606,8
+prove the identity,606,4
+express in logarithmic form,606,7
+solve for x,606,3
+hyperbolic cosine,606,8
+hyperbolic sine,606,8
+integrating factor,607,10
+i.f.,607,10
+e^(integral p dx),607,10
+auxiliary equation,607,10
+complementary function,607,10
+particular integral,607,10
+first-order differential equations,607,9
+linear differential equation,607,9
+second-order differential equations,607,9
+homogeneous equation,607,8
+non-homogeneous equation,607,8
+dy/dx + p y = q,607,9
+constant coefficients,607,7
+a d^2y/dx^2 + b dy/dx + c y = f(x),607,9
+boundary conditions,607,6
+initial conditions,607,6
+exact solution,607,6
+general solution,607,6
+specific solution,607,6
+y = a e^(mx) + b e^(nx),607,8
+solve the differential equation,607,5
+find the general solution,607,5
+find the particular solution,607,5
+differential equation,607,4
+show that y =,607,4
+simple harmonic motion,608,10
+shm,608,10
+damped harmonic motion,608,10
+critical damping,608,10
+heavy damping,608,10
+light damping,608,10
+coupled first-order differential equations,608,10
+predator-prey model,608,9
+mathematical model,608,8
+fluid flow model,608,8
+spring-mass system,608,8
+decay model,608,7
+terminal velocity model,608,7
+d^2x/dt^2 = -omega^2 x,608,9
+rate of change of population,608,6
+interpret the model,608,6
+evaluate the model,608,6
+limitations of the model,608,6
+refine the model,608,6
+long-term behavior,608,6
+as t tends to infinity,608,6
+proportional to,608,4
+rate of increase,608,4
+model predicts,608,5
+maximum population,608,4

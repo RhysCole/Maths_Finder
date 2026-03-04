@@ -1,5 +1,5 @@
 import requests 
-import bs4 as BeautifulSoup
+from bs4 import BeautifulSoup
 
 def scrape_papers(url):
     response = requests.get(url)

@@ -83,28 +83,54 @@ def contains_symbol(image, symbol_path, threshold=0.8):
         return True
         
     return False
-def get_page_number(image, x=142, y = 1596, w = 20, h = 25):
+def auto_crop_to_ink(wide_image):
+    gray = cv2.cvtColor(wide_image, cv2.COLOR_BGR2GRAY)
+    _, thresh = cv2.threshold(gray, 200, 255, cv2.THRESH_BINARY_INV)
+    
+    coords = cv2.findNonZero(thresh)
+    if coords is None:
+        return wide_image 
+        
+    x, y, w, h = cv2.boundingRect(coords)
+    
+    padding = 4
+    x_start = max(0, x - padding)
+    y_start = max(0, y - padding)
+    x_end = min(wide_image.shape[1], x + w + padding)
+    y_end = min(wide_image.shape[0], y + h + padding)
+    
+    return wide_image[y_start:y_end, x_start:x_end]
 
+def get_page_number(image, x=142, y=1596, w=20, h=25):
     if image is None: 
         raise ValueError("Image is empty or not loaded correctly.")
 
-    page_crop = image[y : y+h, x : x+w]
-    test_view = image[y : y+h, x : x+950]
-
-    gray = cv2.cvtColor(page_crop, cv2.COLOR_BGR2GRAY)
+    page_crop = image[y: y+h, x - 55 : x+w + 35]
     
+    tight_crop = auto_crop_to_ink(page_crop)
+
+    plt.imshow(cv2.cvtColor(tight_crop, cv2.COLOR_BGR2RGB))
+    plt.title("Tight Crop Sent to Tesseract")
+    plt.axis('off')
+    plt.show()
+
+    gray = cv2.cvtColor(tight_crop, cv2.COLOR_BGR2GRAY)
     _, thresh = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
 
     custom_config = r'--psm 8 -c tessedit_char_whitelist=0123456789'
     extracted_text = pytesseract.image_to_string(thresh, config=custom_config).strip()
 
+    print(f"Tesseract Read: '{extracted_text}'")
+
     if extracted_text.isdigit():
         return int(extracted_text)
-    elif  x < 200 and not extracted_text.isdigit():
-        text = get_page_number(image, x=1075, y = 1596, w = 20, h = 25)
+    elif x < 200 and not extracted_text.isdigit():
+        # If the left side failed, automatically check the right side!
+        print("Checking right side...")
+        text = get_page_number(image, x=1075, y=1596, w=20, h=25)
         return text
     else:
-        print("could not find page number")
+        print("Could not find page number")
         return -1
 
 def get_question(image):
@@ -213,7 +239,7 @@ def get_questions_from_pdf(Q_pdf, A_pdf):
     image_list = get_images(Q_pdf)
     ans_list = get_images(A_pdf)
     
-    ans_page_nums = list(map(lambda img: get_page_number(img), ans_list))
+    ans_page_nums = list(map(lambda img: get_page_number(img), ans_list[1:]))
 
     master_scanner = setup_scanner("keywords.csv")
 
